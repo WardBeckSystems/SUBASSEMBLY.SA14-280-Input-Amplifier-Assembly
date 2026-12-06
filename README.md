@@ -12,8 +12,8 @@ Ward-Beck Systems sub-assembly SA14-280. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-280 - SA14-280 INPUT AMPLIFIER ASSEMBLY`
-- `14-280A - SA14-280`
+- [14-280 - SA14-280 INPUT AMPLIFIER ASSEMBLY](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-280%20-%20SA14-280%20INPUT%20AMPLIFIER%20ASSEMBLY/)
+- [14-280A - SA14-280](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-280A%20-%20SA14-280/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
